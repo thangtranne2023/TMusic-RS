@@ -100,9 +100,9 @@ Most YouTube Music desktop apps are the website running in a hidden browser. TMu
 
 | | Platform | File | Requires |
 | :---: | --- | --- | --- |
-| 🪟 | **Windows** | [`TMusic.exe`](https://github.com/thangtranne2023/TMusic-RS/releases/latest/download/TMusic.exe) | Windows 10 or later |
-| 🍎 | **macOS** | [`TMusic.dmg`](https://github.com/thangtranne2023/TMusic-RS/releases/latest/download/TMusic.dmg) | macOS 11 or later, Intel or Apple silicon |
-| 🤖 | **Android** | [`TMusic.apk`](https://github.com/thangtranne2023/TMusic-RS/releases/latest/download/TMusic.apk) | Android 8.0 or later |
+| 🪟 | **Windows** | [`TMusic.exe`](https://github.com/thangtranne2023/TMusic-RS/releases) | Windows 10 or later |
+| 🍎 | **macOS** | [`TMusic.dmg`](https://github.com/thangtranne2023/TMusic-RS/releases) | macOS 11 or later, Intel or Apple silicon |
+| 🤖 | **Android** | [`TMusic.apk`](https://github.com/thangtranne2023/TMusic-RS/releases) | Android 8.0 or later |
 
 <details>
 <summary><b>🪟 Windows</b></summary>
